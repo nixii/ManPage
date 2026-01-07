@@ -1,0 +1,11 @@
+name: ManPage
+version: '${project.version}'
+main: dev.nixii.manpage.ManPage
+api-version: '1.21'
+
+commands:
+  man:
+    description: View a manual page for a document!
+    usage: /man <page>
+    aliases: [m]
+    permission: man.man
