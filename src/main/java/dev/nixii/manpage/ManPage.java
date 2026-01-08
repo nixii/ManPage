@@ -8,12 +8,9 @@ import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
 
 import javax.annotation.Nullable;
-import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
-import java.util.Set;
 import java.util.function.Consumer;
-import java.util.stream.Stream;
 
 /*
         This plugin is designed to easily add in manual pages and tutorials for your server.
@@ -105,15 +102,13 @@ public final class ManPage extends JavaPlugin {
 		}
 
 		// alias itself
-		addManPage(this, "man", (Player p) -> {
-			p.sendMessage(
-				Component.text("/man manpage:man")
-					.appendNewline()
-					.append(Component.text("Type /man <page> to view its manual page."))
-					.appendNewline()
-					.append(Component.text("To see a list of pages, type /man list."))
-			);
-		});
+		addManPage(this, "man", (Player p) -> p.sendMessage(
+			Component.text("/man manpage:man")
+				.appendNewline()
+				.append(Component.text("Type /man <page> to view its manual page."))
+				.appendNewline()
+				.append(Component.text("To see a list of pages, type /man list."))
+		));
 		alias(this, "man", "man", "manual");
 
 		// list everything
@@ -133,7 +128,7 @@ public final class ManPage extends JavaPlugin {
 					result.append(", ");
 				}
 
-				p.sendMessage(Component.text("| " + result.toString() + ", ").appendNewline());
+				p.sendMessage(Component.text("| " + result + ", ").appendNewline());
 			}
 		});
 		alias(this, "list", "list", "pages");
