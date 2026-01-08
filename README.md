@@ -12,7 +12,7 @@ library. This lets you customize it much further than most other libraries would
 2. Download the `.JAR` file from the releases on the right side of the screen.
 3. Drag the `.JAR` file into your plugins folder and restart your server.
 
-## Compatability
+## Compatibility
 > ✅ it is compatible<br>
 > ❓️ untested compatibility<br>
 > ⚠️ not fully compatible<br>
